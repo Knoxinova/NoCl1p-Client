@@ -11,4 +11,6 @@
 |---------|----------|
 | 1.0 | [NoCl1p_Client_V1.0.jar](https://github.com/Knoxinova/NoCl1p-Client/releases/download/1.0/NoCl1p_Client_v1.0.jar)|
 | 1.1 | [NoCl1p_Client_V1.1.jar](https://github.com/Knoxinova/NoCl1p-Client/releases/download/1.1/NoCl1p_Client_v1.1.jar) |
-| 1.2 | [NoCl1p_Client_V1.2.jar] |
+| 1.2 | [NoCl1p_Client_V1.2.jar](https://github.com/Knoxinova/NoCl1p-Client/releases/download/1.2/NoCl1p_Client_v1.2.jar) |
+| 1.3 | [NoCl1p_Client_V1.3.jar](https://github.com/Knoxinova/NoCl1p-Client/releases/download/1.3/NoCl1p_Client_v1.3.jar) |
+| 2.0 | [NoCl1p_Client_V2.0.jar](https://github.com/Knoxinova/NoCl1p-Client/releases/download/2.0/NoCl1p_Client_v2.0.jar) |
